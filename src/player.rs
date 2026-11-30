@@ -142,7 +142,9 @@ impl Player {
         let duration = Duration::from_millis(interval);
         let pos = self.player.get_pos();
         let new_pos = pos - duration;
-        self.player.try_seek(new_pos)?;
+        if !(new_pos <= Duration::ZERO) {
+            self.player.try_seek(new_pos)?;
+        }
         Ok(())
     }
 
@@ -150,7 +152,9 @@ impl Player {
         let duration = Duration::from_millis(interval);
         let pos = self.player.get_pos();
         let new_pos = pos + duration;
-        self.player.try_seek(new_pos)?;
+        if !(new_pos > pos) {
+            self.player.try_seek(new_pos)?;
+        }
         Ok(())
     }
 

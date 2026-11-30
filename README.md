@@ -39,7 +39,7 @@ Note that most of these keybinds wont work when searching.
 # References
 
 - [`ratatui`](https://ratatui.rs/)
-- [Rust docs (all of them basically)](https://rust-lang.org/)
+- [Rust docs](https://rust-lang.org/)
 - [`walkdir`](https://docs.rs/walkdir/latest/walkdir/)
 - [`rodio`](https://docs.rs/rodio/latest/rodio/)
 - [`directories`](https://docs.rs/directories/latest/directories/)

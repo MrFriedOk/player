@@ -1,0 +1,51 @@
+# About
+
+I made this project becaue I like music. Mostly because I wanted to learn Rust more, and it did achieve that goal. Of course, it isn't much, this isn't some groundbreaking software, but I did learn a lot about Rust. I also wanted to familiarize myself with Ratatui, since I love TUI and have wanted to build some sort of TUI app. Now I'm probably better prepared to make something that actually matters, but this was a humble attempt.
+
+## Dev Process
+
+At first, I really didn't know what I was doing. I read up on docs for `nucleo_matcher`, tried examples, then I got a basic searching prototpye done. I also used `walkdir` early on, making a function that I'd use later.
+
+After this, I needed to play music of course. I did get music to play, but it wasn't a player. I tried to learn Ratatui, but I couldn't get it for some reason. The Ratatui docs are great, but there's a lot of different ways to make Ratatui apps. I looked at examples for quite a while, then I started to get the hang of it.
+
+Yes, the UI sucks. Yes, I have barely touched Ratatui, but I have something of a "music player".
+
+# Installing
+
+Binary is included with release, see dependencies. It should just run, but do note that I ran into an error that I could not reproduce. It occurred when I made a new config on my PC to test it out. Worked fine after exiting. I would fix this, but I couldn't reproduce it and kind of forgot at some point. Or is that just a poor excuse for being lazy, heck if I know.
+
+## Dependencies
+
+Based on what I needed to run the binary across two different devices. I believe this is all you need.
+
+A terminal.
+
+- [`chafa`](https://hpjansson.org/chafa/), though images aren't shown, I did use `ratatui_image`, which depends on `chafa`. Required to run. If I work on thsi project again, I'd probably try to avoid dependencies.
+
+# Controls
+
+- Tab key, navigate tabs. The whopping two tabs that are available, one of which kind of being useless.
+- C, clear sound queue.
+- /, query in the Home tab.
+- Space, pause/unpause.
+- Up/Down arrows, navigate lists.
+- Escape, exit the program. If searching, exit search. Search closes itself when you hit enter and the search is made.
+
+# References
+
+- [`ratatui`](https://ratatui.rs/)
+- [Rust docs (all of them basically)](https://rust-lang.org/)
+- [`walkdir`](https://docs.rs/walkdir/latest/walkdir/)
+- [`rodio`](https://docs.rs/rodio/latest/rodio/)
+- [`directories`](https://docs.rs/directories/latest/directories/)
+- [`ratatui_image`](https://docs.rs/ratatui-image/latest/ratatui_image/index.html)
+- [`nucleo_matcher`](https://docs.rs/nucleo-matcher/latest/nucleo_matcher/)
+- [`nucleo`](https://docs.rs/nucleo/latest/nucleo/), still used the docs for this one, but I ended up using `nucleo_matcher`
+- [`color_eyre`](https://docs.rs/color-eyre/latest/color_eyre/)
+- [`lofty`](https://docs.rs/lofty/latest/lofty/)
+- [`crossterm`](https://docs.rs/crossterm/latest/crossterm/)
+- [`image`](https://docs.rs/image/latest/image/)
+
+# LLM Use
+
+I did use AI a bit on this project, specifically near the beginning when I was learning how to use Ratatui (among other things). I also used it to debug something relating to channels and multi thread stuff... then I gave up on it after realizing I had zero clue what I was doing and I didn't want to mindlessly copy stuff. That said, I did use examples from docs pretty heavily in this project, the dev process of it at least.

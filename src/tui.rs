@@ -85,7 +85,7 @@ impl App {
         self.render_tabs(frame, tabs, label);
 
         if self.active_screen == 1 {
-            self.render_songs(frame, left, state);
+            self.render_songs(frame, main, state);
         } else {
             self.render_home(frame, main);
         }
@@ -117,16 +117,18 @@ impl App {
         let [queue, image_container] = other.layout(&other_h_layout);
 
         let title = if self.searching {
-            "searching, esc to cancel"
+            "searching"
         } else {
-            "search, / to query"
+            "search"
         };
 
         let text: String = {
             if self.searching {
-                String::from("[ESC]: exit")
+                String::from("[ESC]: exit [ENTER]: append to queue [UP/DOWN]: navigate list")
             } else {
-                String::from("[/]: query  [ESC]: exit app")
+                String::from(
+                    "[/]: query  [ESC]: exit app  [C]: clear queue [LEFT/RIGHT]: seek [U/D]: vol up/down [ENTER]: appent to queue",
+                )
             }
         };
 
@@ -235,6 +237,9 @@ impl App {
                     if self.active_screen == 1 {
                         match char {
                             ' ' => self.player.toggle(),
+                            'd' => self.player.lower_vol(0.05),
+                            'u' => self.player.raise_vol(0.05),
+                            'c' => self.player.clear(&mut self.queue),
                             _ => (),
                         }
                     } else {

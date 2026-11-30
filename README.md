@@ -21,6 +21,10 @@ Yes, the UI sucks. Yes, I have barely touched Ratatui, but there's something of 
 
 Binary is included with release, see dependencies. It should just run, but do note that I ran into an error that I could not reproduce. It occurred when I made a new config on my PC to test it out. Worked fine after exiting. I would fix this, but I couldn't reproduce it and kind of forgot at some point. Or is that just a poor excuse for being lazy, heck if I know.
 
+[Latest release.](https://github.com/MrFriedOk/player/releases/tag/0.1.0)
+
+Also, I don't use Windows at all. I know that I couldn't compile to a `.exe`, so I assumed it was incompatible and did no further research on why it wouldn't. I'm counting on the fact that it doesn't work on Windows at all, so I didn't include a Windows-compatible binary.
+
 ## Dependencies
 
 Based on what I needed to run the binary across two different devices. I believe this is all you need.
@@ -63,4 +67,4 @@ Covered under MIT license, [`LICENSE`](./LICENSE)
 
 # LLM Use
 
-I did use AI a bit on this project, specifically near the beginning when I was learning how to use Ratatui (among other things). I also used it to debug something relating to channels and multi thread stuff... then I gave up on it after realizing I had zero clue what I was doing and I didn't want to mindlessly copy stuff. No AI code remains. That said, I did use examples from docs pretty heavily in this project, the dev process of it at least.
+I did use AI a bit on this project, specifically near the beginning when I was learning how to use Ratatui (among other things). I also used it to debug something relating to channels and multi thread stuff... then I gave up on it after realizing I had zero clue what I was doing and I didn't want to mindlessly copy stuff (I figured it out later.. kind of). No AI code remains. That said, I did use examples from docs pretty heavily in this project, the process of making it at least.

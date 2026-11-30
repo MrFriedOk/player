@@ -141,20 +141,26 @@ impl Player {
     pub fn seek_left(&mut self, interval: u64) -> Result<()> {
         let duration = Duration::from_millis(interval);
         let pos = self.player.get_pos();
-        let new_pos = pos - duration;
-        if !(new_pos <= Duration::ZERO) {
+        if pos - duration > Duration::ZERO {
+            let new_pos = pos - duration;
             self.player.try_seek(new_pos)?;
+        } else {
+            self.player.try_seek(Duration::ZERO)?;
         }
+
         Ok(())
     }
 
     pub fn seek_right(&mut self, interval: u64) -> Result<()> {
         let duration = Duration::from_millis(interval);
         let pos = self.player.get_pos();
-        let new_pos = pos + duration;
-        if !(new_pos > pos) {
+        if pos + duration < pos {
+            let new_pos = pos + duration;
             self.player.try_seek(new_pos)?;
+        } else {
+            self.player.try_seek(pos)?;
         }
+
         Ok(())
     }
 

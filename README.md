@@ -30,6 +30,11 @@ A terminal.
 - Space, pause/unpause.
 - Up/Down arrows, navigate lists.
 - Escape, exit the program. If searching, exit search. Search closes itself when you hit enter and the search is made.
+- Left/Right arrows, seek.
+- Enter, append a song to queue.
+- The various keyboard characters, used to search when searching.
+
+Note that most of these keybinds wont work when searching.
 
 # References
 
@@ -48,4 +53,4 @@ A terminal.
 
 # LLM Use
 
-I did use AI a bit on this project, specifically near the beginning when I was learning how to use Ratatui (among other things). I also used it to debug something relating to channels and multi thread stuff... then I gave up on it after realizing I had zero clue what I was doing and I didn't want to mindlessly copy stuff. That said, I did use examples from docs pretty heavily in this project, the dev process of it at least.
+I did use AI a bit on this project, specifically near the beginning when I was learning how to use Ratatui (among other things). I also used it to debug something relating to channels and multi thread stuff... then I gave up on it after realizing I had zero clue what I was doing and I didn't want to mindlessly copy stuff. No AI code remains. That said, I did use examples from docs pretty heavily in this project, the dev process of it at least.

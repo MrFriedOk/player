@@ -1,14 +1,21 @@
+![a super cool image](./assets/screenshot.png)
+
 # About
 
-I made this project becaue I like music. Mostly because I wanted to learn Rust more, and it did achieve that goal. Of course, it isn't much, this isn't some groundbreaking software, but I did learn a lot about Rust. I also wanted to familiarize myself with Ratatui, since I love TUI and have wanted to build some sort of TUI app. Now I'm probably better prepared to make something that actually matters, but this was a humble attempt.
+**Boring stuff:**
+I made this project because I like music. Mostly because I wanted to learn Rust more, and it did achieve that goal. Of course, it isn't much, this isn't some groundbreaking software, but I did learn a lot about Rust. I also wanted to familiarize myself with Ratatui, since I love TUI and have wanted to build some sort of TUI app. Now I'm probably better prepared to make something that actually matters, but this was a humble attempt.
+
+It's probably the most crude possible way you could make an audio player. When it runs, audio plays. When it exits, audio stops. It's not like MPD.
+
+You can search for songs too I suppose, this is probably the only redeeming quality it has.. though, I relied on a crate to do most of the work.
 
 ## Dev Process
 
-At first, I really didn't know what I was doing. I read up on docs for `nucleo_matcher`, tried examples, then I got a basic searching prototpye done. I also used `walkdir` early on, making a function that I'd use later.
+At first, I really didn't know what I was doing. I read up on docs, tried examples, then I got a basic prototypes (zero stdin, just hardcoded things).
 
-After this, I needed to play music of course. I did get music to play, but it wasn't a player. I tried to learn Ratatui, but I couldn't get it for some reason. The Ratatui docs are great, but there's a lot of different ways to make Ratatui apps. I looked at examples for quite a while, then I started to get the hang of it.
+After this, I needed to play music of course. I did get music to play, but it wasn't a player. I tried to learn Ratatui, but I couldn't get it down for some reason. The Ratatui docs are great, but there's a lot of different ways to make Ratatui apps. I looked at examples for quite a while, then I started to get the hang of it.
 
-Yes, the UI sucks. Yes, I have barely touched Ratatui, but I have something of a "music player".
+Yes, the UI sucks. Yes, I have barely touched Ratatui, but there's something of a "music player".
 
 # Installing
 
@@ -20,7 +27,7 @@ Based on what I needed to run the binary across two different devices. I believe
 
 A terminal.
 
-- [`chafa`](https://hpjansson.org/chafa/), though images aren't shown, I did use `ratatui_image`, which depends on `chafa`. Required to run. If I work on thsi project again, I'd probably try to avoid dependencies.
+- [`chafa`](https://hpjansson.org/chafa/), though images aren't shown, I did use `ratatui_image`, which depends on `chafa`. Required to run. If I work on this project again, I'd probably try to avoid dependencies.
 
 # Controls
 
@@ -50,6 +57,9 @@ Note that most of these keybinds wont work when searching.
 - [`lofty`](https://docs.rs/lofty/latest/lofty/)
 - [`crossterm`](https://docs.rs/crossterm/latest/crossterm/)
 - [`image`](https://docs.rs/image/latest/image/)
+
+# License
+Covered under MIT license, [`LICENSE`](./LICENSE)
 
 # LLM Use
 

@@ -19,7 +19,7 @@ Yes, the UI sucks. Yes, I have barely touched Ratatui, but there's something of 
 
 # Installing
 
-Binary is included with release, see dependencies. It should just run, but do note that I ran into an error that I could not reproduce. It occurred when I made a new config on my PC to test it out. Worked fine after exiting. I would fix this, but I couldn't reproduce it and kind of forgot at some point. Or is that just a poor excuse for being lazy, heck if I know.
+Binary is included with release, see dependencies. It should just run, but do note that I ran into an error that I could not reproduce. It occurred when I made a new config on another device to test it out. Worked fine after exiting. I would fix this, but I couldn't reproduce it and kind of forgot at some point. Or is that just a poor excuse for being lazy, heck if I know.
 
 [Latest release.](https://github.com/MrFriedOk/player/releases/tag/0.1.0)
 
@@ -27,9 +27,9 @@ Also, I don't use Windows at all. I know that I couldn't compile to a `.exe`, so
 
 ## Dependencies
 
-Based on what I needed to run the binary across two different devices. I believe this is all you need.
+Based on what I needed to run the binary across two different devices,  I believe this is all you need.
 
-A terminal.
+- A terminal.
 
 - [`chafa`](https://hpjansson.org/chafa/), though images aren't shown, I did use `ratatui_image`, which depends on `chafa`. Required to run. If I work on this project again, I'd probably try to avoid dependencies.
 
